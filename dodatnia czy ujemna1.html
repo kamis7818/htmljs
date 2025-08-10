@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <script type="text/javascript">
+ function sprawdz()
+ {
+ var liczba = document.getElementById("pole").value;
+
+
+ if (liczba > 0) document.getElementById("wynik").innerHTML = "Liczba jest dodatnia" // napisz wartosc jest dodatnia
+ else if (liczba < 0) document.getElementById("wynik").innerHTML = "Liczba jest ujemna" // napisz wartosc jest ujemna
+ else document.getElementById("wynik").innerHTML="zero";    // (liczba == 0) // napisz wartosc 0
+// jesli cos nie jest liczba to wyswietl komunikat
+ if (isNaN(liczba)) document.getElementById("wynik").innerHTML = "To nie jest liczba"; // napisz komunikat ze to nie jest licz
+     // jesli nikt nic nie wpisze i sprawdzi to wyswietl komunikat
+ if (liczba == "") document.getElementById("wynik").innerHTML = "Nie wpisano liczby"; // napisz komunikat ze nie wpisano liczby
+ }
+
+    </script>
+</head>
+
+
+
+
+
+<body>
+<h1>Liczba dodatnia czy ujemna?</h1>
+<p>Wpisz liczbę i sprawdź, czy jest dodatnia, ujemna czy rowna zero </p>
+<input type="text" id="pole" />
+<input type="submit" value="Sprawdź" onclick="sprawdz()" />
+<div id="wynik"></div>
+</body>
+</html>
